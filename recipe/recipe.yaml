@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: maggma
-  version: "0.78.0"
+  version: "0.78.1"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/maggma-${{ version }}.tar.gz
-  sha256: af2bab427291a57e744e87f8668d36b41eb6f8c1a2a32a151631a761f454b96c
+  sha256: 83de60d3151a3c26e1dfdfc7be55169585ccf6e2f2673497f696184714ed5c5c
 
 build:
   number: 0
